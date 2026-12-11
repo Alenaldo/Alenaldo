@@ -1,6 +1,6 @@
 # Olá, eu sou o Alenaldo 👋
 
-**Desenvolvedor de Software Pleno (C++/Qt e Java)** em São Luís, Maranhão.
+**Desenvolvedor de Software Pleno (C++/Qt e Java)** no Brasil.
 
 Desenvolvo módulos em **C++/Qt** para aplicações financeiras com alto volume de dados. Também trabalho com **Java**. Antes de programar, passei mais de 6 anos em suporte de TI, o que me deu uma visão completa, do usuário final ao código.
 
